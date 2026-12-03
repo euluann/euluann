@@ -1,40 +1,48 @@
-<div align="center">
+<div align="center">  <h1> Luan </h1>  <h3>Backend & Systems Developer</h3>  <p>
+    Passionate about low-level programming, operating systems, automation
+    and understanding how computers work under the hood.
+  </p>  <p>
+    <a href="https://github.com/euluann">GitHub</a>
+    &nbsp; • &nbsp;
+    <a href="mailto:euluann.pestana@gmail.com">Email</a>
+  </p></div>---
 
-  <h1>Hello, I'm Luan 👋</h1>
+<h2>About Me</h2>- Backend & Systems Developer focused on building software and solving technical problems.
+- Passionate about low-level programming and computer systems.
+- Exploring operating system development and computer architecture.
+- Programming in Python, C and Assembly.
+- Linux enthusiast.
+- Interested in understanding what happens beneath software abstractions.
 
-  <p>Backend & Systems Developer passionate about low-level programming, operating systems, automation and understanding how computers work under the hood.</p>
+---
 
-</div><h2>🚀 About me</h2><ul>
+<h2>Areas of Interest</h2>Area| Interests
+Systems| Operating Systems, Linux, Systems Programming
+Low-Level| C, Assembly, Memory Management
+Architecture| CPU Architecture, Binary Formats
+Development| Backend, Python, Automation
+Computing| Computer Architecture, Hardware
 
-  <li>💻 Backend & Systems Developer focused on building software and solving technical problems</li>
-  <li>⚙️ Passionate about low-level programming and computer systems</li>
-  <li>🧠 Exploring operating system development and computer architecture</li>
-  <li>🔧 Programming in Python, C and Assembly</li>
-  <li>🐧 Linux enthusiast</li>
-  <li>🔍 I love understanding how things work beneath the abstractions</li>
+---
 
-</ul><h2>🛠️ Interests</h2><ul>
-  <li>🖥️ Operating System Development</li>
-  <li>⚡ Low-Level Programming</li>
-  <li>🔩 Python, C & Assembly Programming</li>
-  <li>🧠 Computer Architecture</li>
-  <li>💾 Memory, CPU & Binary Formats</li>
-  <li>🐧 Linux & Systems Programming</li>
-  <li>⚙️ Backend Development</li>
-  <li>🤖 Automation & Scripting</li>
-  <li>📱 Android & Software Tooling</li>
-
-</ul><h2>📚 Currently</h2><p>
+<h2>Currently Exploring</h2><p>
   Exploring operating system development, x86_64 architecture, Assembly,
-  C and low-level programming while building systems and tools that help me
-  understand what happens beneath the abstractions.
-</p>
+  C and low-level programming while building systems and tools to deepen
+  my understanding of computer internals.
+</p>---
 
-</ul><h2>💻 Languages & Technologies</h2><p>
+<h2>Languages & Technologies</h2><p>
+  <strong>Languages:</strong> C, Python, Assembly
+  <br>
+  <strong>Environment:</strong> Linux, Git, Bash
+  <br>
+  <strong>Interests:</strong> Systems Programming, Computer Architecture, Backend Development
+</p>---
 
-</p><h2>📫 Contact</h2><ul>
-  <li>Email: <a href="mailto:euluann.pestana@gmail.com">euluann.pestana@gmail.com</a></li>
+<h2>Contact</h2><a href="mailto:euluann.pestana@gmail.com">euluann.pestana@gmail.com</a>
 
-</ul><blockquote>
-  "Understanding how things work is the first step to creating something new."
-</blockquote>
+---
+
+<div align="center">
+  <i>"Understanding how things work is the first step to creating something new."</i>
+</div>
