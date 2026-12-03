@@ -36,7 +36,7 @@ Computing| Computer Architecture, Hardware
   <br>
   <strong>Environment:</strong> Linux, Git, Bash
   <br>
-  <strong>Interests:</strong> Systems Programming, Computer Architecture, Backend Development
+  <strong>Interests:</strong> Systems Programming, Computer Architecture, Backend Development, Neural Networks
 </p>---
 
 <h2>Contact</h2><a href="mailto:euluann.pestana@gmail.com">euluann.pestana@gmail.com</a>
